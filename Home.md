@@ -9,19 +9,19 @@
 * Identifikasi nightId sebagai kunci utama dengan memberi anotasi dengan @PrimaryKey, dan setel parameter autoGenerate menjadi true.
 *Buat anotasi properti yang tersisa dengan @ColumnInfo dan sesuaikan namanya seperti ini. 
 kodingan:
-	`@Entity(tableName = "daily_sleep_quality_table")`
-	`data class SleepNight(`
-		`@PrimaryKey(autoGenerate = true)`
-		`var nightId: Long = 0L,`
+	`@Entity(tableName = "daily_sleep_quality_table")
+	data class SleepNight(
+		@PrimaryKey(autoGenerate = true)
+		var nightId: Long = 0L,
 		
-		`@ColumnInfo(name = "start_time_milli")`
-		`val startTimeMilli: Long = System.currentTimeMillis(),`
+		@ColumnInfo(name = "start_time_milli")
+		val startTimeMilli: Long = System.currentTimeMillis(),
 		
-		`@ColumnInfo(name = "end_time_milli")`
-		`vae endTimeMilli: Long = startTimeMilli,`
+		@ColumnInfo(name = "end_time_milli")
+		vae endTimeMilli: Long = startTimeMilli,
 		
-		`@ColumnInfo(name = "quality_rating")`
-		`var sleepQuality: Int = -1`
+		@ColumnInfo(name = "quality_rating")
+		var sleepQuality: Int = -1
 
 2. Data Access Object (DAO), merupakan sebuah objek yang menyediakan sebuah interface yang abstrak dimana ditujukan untuk aplikasi yang berhubungan dengan database atau mekanisme dalam persistence. Ada 4 jenis anitasi DAO, yaitu:
    @Insert : room menghasilkan penerapan yang menyisipkan semua parameter ke database dalam satu kali transaksi
