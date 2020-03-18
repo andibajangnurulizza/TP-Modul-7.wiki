@@ -8,6 +8,7 @@
 * Beri anotasi kelas data dengan @Entity, dan beri nama tabel daily_sleep_quality_table
 * Identifikasi nightId sebagai kunci utama dengan memberi anotasi dengan @PrimaryKey, dan setel parameter autoGenerate menjadi true.
 *Buat anotasi properti yang tersisa dengan @ColumnInfo dan sesuaikan namanya seperti ini. 
+.
 kodingan:
 	`@Entity(tableName = "daily_sleep_quality_table")
 	data class SleepNight(
